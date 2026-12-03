@@ -16,7 +16,6 @@ stardust-xr-asteroids.workspace = true
 stardust-xr-panels = { path = "../", version = "0.53.0-rc.2" }
 tokio = { version = "1.49.0", features = ["sync"] }
 derive-where = "1.6.0"
-directories = "6.0.0"
 mint.workspace = true
 tracing.workspace = true
 rustc-hash = "2.1.2"
