@@ -1,6 +1,6 @@
 [package]
 name = "stardust-xr-panels"
-version = "0.53.0-rc.1"
+version = "0.53.0-rc.2"
 edition = "2024"
 
 authors = ["Nova King <technobaboo@proton.me>"]
@@ -15,15 +15,14 @@ members = ["asteroids"]
 [workspace.dependencies]
 tracing = "0.1.44"
 mint = "0.5.9"
-gluon-ipc = "0.1.1"
-stardust-xr-protocol = "0.53.0-rc.1"
-stardust-xr-fusion = "0.53.0-rc.1"
-stardust-xr-asteroids = "0.53.0-rc.1"
+gluon-ipc = "0.2.0"
+stardust-xr-protocol = "0.53.0-rc.2"
+stardust-xr-fusion = "0.53.0-rc.2"
+stardust-xr-asteroids = "0.53.0-rc.2"
 
 [dependencies]
 gluon-ipc.workspace = true
 stardust-xr-protocol.workspace = true
-stardust-xr-fusion.workspace = true
 tokio = { version = "1.49.0", features = ["sync"] }
 mint.workspace = true
 tracing.workspace = true
@@ -31,9 +30,9 @@ serde = { version = "1.0.228", features = ["derive"], optional = true }
 xdg = "3.0.0"
 
 [build-dependencies]
-stardust-xr-protocol = "0.53.0-rc.1"
-gluon-ipc-parser = "0.1.1"
-gluon-ipc-codegen = "0.1.1"
+stardust-xr-protocol = "0.53.0-rc.2"
+gluon-ipc-parser = "0.2.0"
+gluon-ipc-codegen = "0.2.0"
 
 [features]
 serde = ["dep:serde", "stardust-xr-protocol/serde"]
