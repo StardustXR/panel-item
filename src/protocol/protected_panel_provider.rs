@@ -184,7 +184,7 @@ impl ProtectedPanelProvider {
         drop(gluon_ret);
         secret.write(&mut gluon_builder)?;
         acceptor.write(&mut gluon_builder)?;
-        gluon_ipc::transact(&self.obj, 8u32, gluon_builder)?;
+        gluon_ipc::transact_async(&self.obj, 8u32, gluon_builder).await?;
         let mut reader = gluon_recv.recv().await?;
         let __ret_result = gluon_ipc::Convertable::read(&mut reader)?;
         tracing::trace!(

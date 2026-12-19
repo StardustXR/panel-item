@@ -77,7 +77,7 @@ impl PanelItemAcceptor {
         gluon_builder.write_ref(&gluon_ret)?;
         drop(gluon_ret);
         item.write(&mut gluon_builder)?;
-        gluon_ipc::transact(&self.obj, 8u32, gluon_builder)?;
+        gluon_ipc::transact_async(&self.obj, 8u32, gluon_builder).await?;
         let mut reader = gluon_recv.recv().await?;
         let __ret_shell = gluon_ipc::Convertable::read(&mut reader)?;
         let __ret_output_spatial = gluon_ipc::Convertable::read(&mut reader)?;
