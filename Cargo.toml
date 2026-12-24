@@ -15,10 +15,28 @@ members = ["asteroids"]
 [workspace.dependencies]
 tracing = "0.1.44"
 mint = "0.5.9"
-gluon-ipc = "0.3.0"
-stardust-xr-protocol = "0.53.0"
-stardust-xr-fusion = "0.53.0"
-stardust-xr-asteroids = "0.53.0"
+gluon-ipc = "0.3.1"
+
+[workspace.dependencies.stardust-xr-protocol]
+version = "0.53.0"
+git = "https://github.com/StardustXR/core"
+branch = "refactor/floating-spatial"
+
+[workspace.dependencies.stardust-xr-fusion]
+version = "0.53.0"
+git = "https://github.com/StardustXR/core"
+branch = "refactor/floating-spatial"
+
+[workspace.dependencies.stardust-xr-molecules]
+version = "0.53.0"
+git = "https://github.com/StardustXR/molecules"
+branch = "refactor/floating-spatial"
+
+[workspace.dependencies.stardust-xr-asteroids]
+version = "0.53.0"
+git = "https://github.com/StardustXR/asteroids"
+branch = "refactor/floating-spatial"
+
 
 [dependencies]
 gluon-ipc.workspace = true
@@ -30,7 +48,7 @@ serde = { version = "1.0.228", features = ["derive"], optional = true }
 xdg = "3.0.0"
 
 [build-dependencies]
-stardust-xr-protocol = "0.53.0"
+stardust-xr-protocol.workspace = true
 gluon-ipc-parser = "0.3.0"
 gluon-ipc-codegen = "0.3.0"
 

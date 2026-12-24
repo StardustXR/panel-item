@@ -92,7 +92,7 @@ impl<State: ValidState> CustomElement<State> for PanelShell<State> {
         _ = self
             .handler
             .item_output_spatial
-            .set_relative_transform(inner.clone(), self.transform);
+            .set_transform(inner.clone(), self.transform);
     }
 
     fn frame(
